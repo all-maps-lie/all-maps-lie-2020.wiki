@@ -1,6 +1,5 @@
 ## TODO:
 * see: http://criticalgis.blogspot.com/2014/01/harvard-gsd-critical-and-social.html
-* 
 
 ***
 ***
