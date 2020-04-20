@@ -23,3 +23,13 @@
 ## Is affective mapping a valid pursuit for a final project? You don't need to mention this in class if it doesn't seem like other people had similar difficulties in pinning down a topic. 
 
 + Yes! We can discuss more in Office hours or in class :) -- glad you asked!
+
+
+## What is the best way to deal with incomplete data sets? i.e. if you're given specific data for 20 out of 50 states, and for the remaining 30 states you one cumulative number... is there a better alternative than to just average the cumulative number by 30?
+
+* Generally I'd leave those states out. You can do a lot of statistical magic to try and make the data work for you, but I would rather have less geographic representation and higher accuracy than more coverage and lower accuracy.
+
+## I had a *really* difficult time with the week 3 assignment, and I'm wondering if I went about it in a really inefficient way. Do you plan to use class time to review how to do the homework? If not I'd like to book office hours to chat about what I did and how I might change my approach moving forward. 
+
+## When is the best circumstance to use each? I notice that they're different from using/trying to use the different platforms, but what generalizations can you tell us about each? I feel, for someone who's not such a strong coder, Leaflet.js may not be the best option.
+
